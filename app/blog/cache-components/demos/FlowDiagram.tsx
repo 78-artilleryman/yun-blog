@@ -189,7 +189,7 @@ export function FlowDiagram({
     );
     return out;
     // stepOf는 cols에서 파생되므로 cols만 의존한다
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    // oxlint-disable-next-line react-hooks/exhaustive-deps
   }, [cols]);
 
   // 한 바퀴 전체 시간 (가장 늦게 끝나는 단계 기준)
@@ -365,7 +365,7 @@ export function FlowDiagram({
       stop();
     };
     // stepOf는 cols에서 파생되므로 cols만 의존한다
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    // oxlint-disable-next-line react-hooks/exhaustive-deps
   }, [cols, edges]);
 
   const flatIndex = (c: number, i: number) => cols.slice(0, c).flat().length + i;

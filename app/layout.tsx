@@ -36,6 +36,9 @@ function LinkedInIcon() {
   );
 }
 
+// 빌드 시점의 연도. 렌더링 중에 Date를 호출하지 않도록 모듈에서 한 번만 계산한다.
+const year = new Date().getFullYear();
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
@@ -46,7 +49,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col px-6">
           <main className="flex-1 pt-16 pb-24">{children}</main>
           <footer className="flex items-center justify-between border-t border-neutral-200 py-8 text-sm text-neutral-500 dark:border-neutral-800 dark:text-neutral-400">
-            <span>© {new Date().getFullYear()} 윤병현</span>
+            <span>© {year} 윤병현</span>
             <div className="flex items-center gap-4">
               <a
                 href="https://github.com/78-artilleryman"
